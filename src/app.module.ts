@@ -17,7 +17,7 @@ import { ProductService } from './Service/ProductService';
       isGlobal: true,
     }),
   ],
-  controllers: [AppController, TestController, CrawlController, ProductController],
+  controllers: [AppController, CrawlController, ProductController],
   providers: [AppService, PrismaService, CrawlService, SaveProductService, ProductService],
 })
 export class AppModule { }
