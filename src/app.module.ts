@@ -3,7 +3,6 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ConfigModule } from '@nestjs/config';
 
-import { TestController } from './Controller/TestController';
 import { PrismaService } from './prisma.service';
 import { CrawlService } from './crawl/crawl.service';
 import { CrawlController } from './crawl/crawl.controller';
